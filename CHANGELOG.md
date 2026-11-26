@@ -30,6 +30,13 @@ project adheres to [Semantic Versioning][semver].
   bodies to `init-project` for a brand-new repository or module,
   since it loads both of them itself.
 
+### Fixed
+
+- Pin the Temporal dev server in the `project-rules` Compose
+  template to `1.10.1` instead of `1.10.0`. Its bundled Web UI
+  (2.56.4) fixes the blank page in Chrome 158+, caused by a
+  `script-src 'strict-dynamic'` CSP (temporalio/ui#4126).
+
 ## [0.7.0] - 2026-11-12
 
 ### Added
