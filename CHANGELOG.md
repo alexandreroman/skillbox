@@ -18,6 +18,11 @@ project adheres to [Semantic Versioning][semver].
   with a one-line `CLAUDE.md` importing it, or `CLAUDE.md` only,
   then records the choice in the project memory. Integration mode
   asks the same question when neither file exists yet.
+- A Java code-style rule in `project-rules`: no blank line right
+  after the opening brace of a type declaration or right before its
+  closing brace. The Spring Boot reference examples that had one
+  now follow the rule, so agents stop copying the blank line into
+  classes and interfaces only.
 
 ### Changed
 

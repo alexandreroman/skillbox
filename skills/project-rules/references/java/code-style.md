@@ -10,6 +10,26 @@ code only — do not reformat untouched code.
 - No trailing whitespace on any line.
 - Exactly one blank line between methods.
 - No more than one consecutive blank line anywhere.
+- No blank line right after the opening brace of a
+  type declaration (class, interface, enum, record,
+  annotation type), nor right before its closing
+  brace — the first member follows the brace
+  directly:
+
+```java
+// Bad
+public final class Bookings {
+
+    public static final String TASK_QUEUE = "taxi-booking";
+
+}
+
+// Good
+public final class Bookings {
+    public static final String TASK_QUEUE = "taxi-booking";
+}
+```
+
 - One statement per line — never chain multiple
   statements with `;` on the same line.
 

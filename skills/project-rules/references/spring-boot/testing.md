@@ -39,7 +39,6 @@ auto-configures the connection properties:
 ```java
 @TestConfiguration(proxyBeanMethods = false)
 class ContainersConfig {
-
     @Bean
     @ServiceConnection
     PostgreSQLContainer<?> postgres() {

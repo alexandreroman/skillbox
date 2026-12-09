@@ -90,7 +90,6 @@ over a global `@ControllerAdvice` / `@RestControllerAdvice`:
 @RestController
 @RequestMapping("/bookings")
 class BookingController {
-
     @ExceptionHandler(BookingNotFoundException.class)
     ProblemDetail handle(BookingNotFoundException e) {
         return ProblemDetail.forStatusAndDetail(
