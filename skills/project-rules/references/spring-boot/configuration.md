@@ -8,7 +8,6 @@ Always annotate configuration classes with
 ```java
 @Configuration(proxyBeanMethods = false)
 public class MyAppConfiguration {
-
     @Bean
     MyService myService(MyRepository repository) {
         return new MyService(repository);
@@ -59,7 +58,6 @@ Enable the record in the configuration class:
 @Configuration(proxyBeanMethods = false)
 @EnableConfigurationProperties(BillingProperties.class)
 public class BillingConfiguration {
-
     @Bean
     BillingService billingService(
             BillingProperties props) {

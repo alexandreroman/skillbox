@@ -11,7 +11,6 @@ everything `public` by default:
 ```java
 @Service
 class OrderService {
-
     private final OrderRepository repository;
 
     OrderService(OrderRepository repository) {
