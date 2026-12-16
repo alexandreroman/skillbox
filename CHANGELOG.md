@@ -38,9 +38,10 @@ project adheres to [Semantic Versioning][semver].
 ### Fixed
 
 - Pin the Temporal dev server in the `project-rules` Compose
-  template to `1.10.1` instead of `1.10.0`. Its bundled Web UI
+  template to `1.10.2` instead of `1.10.0`. Its bundled Web UI
   (2.56.4) fixes the blank page in Chrome 158+, caused by a
-  `script-src 'strict-dynamic'` CSP (temporalio/ui#4126).
+  `script-src 'strict-dynamic'` CSP (temporalio/ui#4126), and its
+  embedded Server 1.32.3 carries security fixes.
 
 ## [0.7.0] - 2026-11-12
 

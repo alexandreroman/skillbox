@@ -8,7 +8,7 @@
 
 services:
   temporal:
-    image: temporalio/temporal:1.10.1
+    image: temporalio/temporal:1.10.2
     command:
       - server
       - start-dev
